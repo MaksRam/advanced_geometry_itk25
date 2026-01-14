@@ -1,7 +1,7 @@
 from math import sqrt
 class Cube:
-    # TODO GUI jaoks vajalik meta-info
     name = 'Kuup'
+    fields = [('side', 'Külg')]
 
     def __init__(self, side):
         try:
@@ -38,3 +38,9 @@ class Cube:
     def results(self) -> dict:
         """Ühtne väljund GUI jaoks"""
         # TODO key: value results
+        return {'Külg': self.side,
+                'Ruumala': self.volume(),
+                'Pindala': self.area(),
+                'Külje diagonaal': self.face_diagonal(),
+                'Vastasnurkade diagonaal': self.solid_diagonal(),
+                  }

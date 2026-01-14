@@ -1,8 +1,8 @@
 from math import sqrt
 
 class Cuboid:
-    # TODO GUI meta-info
     name = 'Risttahukas'
+    fields = [('length', 'Pikkus'), ('width', 'Laius'), ('height', 'Kõrgus')]
 
     def __init__(self, length, width, height):
         try:
@@ -46,4 +46,12 @@ class Cuboid:
 
     def results(self) -> dict:
         """Ühtne väljund GUI jaoks"""
-        # TODO key: value results
+        # key: value results
+        return {
+            'Pikkus': self.length,
+            'Laius': self.width,
+            'Kõrgus': self.height,
+            'Pindala': self.area(),
+            'Diagonaal': self.diagonal(),
+            'Ruumala': self.volume(),
+        }
