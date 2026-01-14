@@ -37,7 +37,7 @@ class Cube:
 
     def results(self) -> dict:
         """Ühtne väljund GUI jaoks"""
-        # TODO key: value results
+
         return {'Külg': self.side,
                 'Ruumala': self.volume(),
                 'Pindala': self.area(),

@@ -59,7 +59,8 @@ class GeometryApp(tk.Tk):
         btns.pack(fill="x")
 
         # TODO command=calculate
-        ttk.Button(btns, text="Arvuta", command=self.calculate).pack(side="left")
+        ttk.Button(btns, text="Arvuta", command=self.calculate
+                   ).pack(side="left")
         # TODO command=clear_all
         ttk.Button(btns, text="Puhasta", command=self.clear_all).pack(side="left", padx=10)
 
